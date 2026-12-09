@@ -1,0 +1,44 @@
+{
+  "check": {
+    "diagnostics": 0,
+    "not_checked": [
+      "data-edge"
+    ],
+    "turning_warnings": 0,
+    "viewport": "1280x800"
+  },
+  "compiler": {
+    "command": "node cli/michiyuki.mjs compile examples/radio-department/plan.json -o examples/radio-department/shots.json --dem \"https://stars.optgeo.org/mapterhorn-japan-bridge/{z}/{x}/{y}\" --dem-zoom 16 --dem-shift 2",
+    "module": "camera/director-plan.ts (E044)",
+    "name": "michiyuki",
+    "version": "0.4.0"
+  },
+  "duration_s": 134.9,
+  "file": "shots.json",
+  "generated_at": "2026-12-09T21:20:05+09:00",
+  "packed": "none",
+  "release": "2026-12-09.1",
+  "sha256": "2907d03db371ec4146a48dec79ef052fc2a7fbd51d1814873fbbbc2823763905",
+  "shots": 7,
+  "size_bytes": 13853,
+  "source": {
+    "commit": "fc5438203c878958ef30163068118eb4d2a1a008",
+    "note": "Byte-identical to examples/radio-department/shots.json in dwg7/michiyuki at the commit above (main HEAD when this release was prepared); identity verified by sha256 on 2026-12-09. Duration measured with michiyuki's scriptDuration on the parsed script: 134.9201634456187 s (catalogued as 134.9 s; the site describes the tour as 135 s). This is the radio department tour at v4: PR #14 added the follow smoothing knob (motion.smooth_m), PR #15 compiled v4 from a measured diagnosis of v3 (the dive's pace is 3, the run stops at Radio Kaikan for an orbit, the pull up is two flights), PR #16 rebuilt the demo site for v4, and PR #17 added a note comparing waypoint splines (a comparison note, not a change to this tour). The shots carry no packed declaration, so packed is none. The plan's compile command is recorded in examples/radio-department/README.md.",
+    "path": "examples/radio-department/shots.json",
+    "plan": "examples/radio-department/plan.json",
+    "repo": "https://github.com/dwg7/michiyuki"
+  },
+  "terrain": {
+    "name": "Mapterhorn Japan Bridge DEM",
+    "shift_m": 2,
+    "tiles": "https://stars.optgeo.org/mapterhorn-japan-bridge/{z}/{x}/{y}",
+    "version": "unknown: the DEM tiles are not version-pinned in the compile record, so the exact tile vintage the heights were checked against cannot be recovered from the script",
+    "zoom": 16
+  },
+  "title": "Radio department: a short tour over Akihabara",
+  "tour": "radio-department",
+  "urls": {
+    "manifest": "https://dwg7.unopengis.org/michiyuki-tours/tours/radio-department/2026-12-09.1/manifest.json",
+    "shots": "https://dwg7.unopengis.org/michiyuki-tours/tours/radio-department/2026-12-09.1/shots.json"
+  }
+}
