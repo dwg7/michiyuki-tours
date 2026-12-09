@@ -1,0 +1,44 @@
+{
+  "check": {
+    "diagnostics": 5,
+    "not_checked": [
+      "data-edge"
+    ],
+    "turning_warnings": 1,
+    "viewport": "1280x800"
+  },
+  "compiler": {
+    "command": "node cli/michiyuki.mjs compile examples/kawazu-loop/plan.json -o examples/kawazu-loop/shots.json --dem \"https://stars.optgeo.org/mapterhorn-japan-bridge/{z}/{x}/{y}\" --dem-zoom 16 --dem-shift 2",
+    "module": "camera/director-plan.ts (E044)",
+    "name": "michiyuki",
+    "version": "0.4.0"
+  },
+  "duration_s": 389.1,
+  "file": "shots.json",
+  "generated_at": "2026-12-09T21:10:05+09:00",
+  "packed": "none",
+  "release": "2026-12-09.1",
+  "sha256": "b8257c6961c4269708ab5993f15dabdb7b1d554c5bab00ce8fc0780f5d2b8471",
+  "shots": 3,
+  "size_bytes": 15337,
+  "source": {
+    "commit": "80b010d0a27aef213a104d43d77cdf8062338120",
+    "note": "Byte-identical to examples/kawazu-loop/shots.json in dwg7/michiyuki at the commit above (merged to main by PR #37, merge commit f7bf1ebc00470d1cf864dee4dffe51eec83f2394); identity verified by sha256 on 2026-12-09. The plan's line carries the deck's measured profile: points 14 to 38 read from the dorayaki-kawazu tileset surfels (MMS point cloud) in PR #32, the tail (points 49 to 61) extended with the same band readings and the follow's smoothing set to 15 m in PR #37. Approach heights are from the Geospatial Information Authority of Japan elevation API. The one turning warning is in the last two seconds, where the gaze rounds the line's final hook; five clearance warnings are informational (camera under 15 m over the ground by design).",
+    "path": "examples/kawazu-loop/shots.json",
+    "plan": "examples/kawazu-loop/plan.json",
+    "repo": "https://github.com/dwg7/michiyuki"
+  },
+  "terrain": {
+    "name": "Mapterhorn Japan Bridge DEM",
+    "shift_m": 2,
+    "tiles": "https://stars.optgeo.org/mapterhorn-japan-bridge/{z}/{x}/{y}",
+    "version": "unknown: the DEM tiles are not version-pinned in the compile record, so the exact tile vintage the heights were checked against cannot be recovered from the script",
+    "zoom": 16
+  },
+  "title": "Kawazu loop bridge: a driver's run down Route 414",
+  "tour": "kawazu-loop",
+  "urls": {
+    "manifest": "https://dwg7.unopengis.org/michiyuki-tours/tours/kawazu-loop/2026-12-09.1/manifest.json",
+    "shots": "https://dwg7.unopengis.org/michiyuki-tours/tours/kawazu-loop/2026-12-09.1/shots.json"
+  }
+}
