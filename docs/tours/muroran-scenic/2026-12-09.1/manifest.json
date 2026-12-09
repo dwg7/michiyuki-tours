@@ -1,0 +1,44 @@
+{
+  "check": {
+    "diagnostics": 0,
+    "not_checked": [
+      "data-edge"
+    ],
+    "turning_warnings": 0,
+    "viewport": "1280x800"
+  },
+  "compiler": {
+    "command": "node cli/michiyuki.mjs compile examples/plans/muroran-scenic.json -o examples/shots/muroran-scenic.json --dem \"https://stars.optgeo.org/mapterhorn-japan-bridge/{z}/{x}/{y}\" --dem-zoom 16 --dem-shift 2",
+    "module": "camera/director-plan.ts (E044)",
+    "name": "michiyuki",
+    "version": "0.4.0"
+  },
+  "duration_s": 222.4,
+  "file": "shots.json",
+  "generated_at": "2026-12-09T21:36:00+09:00",
+  "packed": "none",
+  "release": "2026-12-09.1",
+  "sha256": "5b531906238c53ff50c2c1effb25a74bfb6a8423927ae3e1d6e16a2816282224",
+  "shots": 1,
+  "size_bytes": 60244,
+  "source": {
+    "commit": "2ffdd1e98a73f89ea15e5faccd28ee08bb60fcad",
+    "note": "Byte-identical to examples/shots/muroran-scenic.json in dwg7/michiyuki at the commit above (main HEAD when this release was prepared); identity verified by sha256 on 2026-12-09. Duration measured with michiyuki's scriptDuration on the parsed script: 222.42864615040207 s (catalogued as 222.4 s). E057: the nine places of hfu/murorantiles' scenic tour (docs/citywide.html), flown as one line: a single follow at 45 m/s with the camera framed 530 m over the ground. Recompiling the plan with the recorded command at the commit above reproduces the shots exactly; only the plan path string in the header differs (the plan has moved from demo/plans/ to examples/plans/ since the script was first compiled). The shots carry no packed declaration, so packed is none.",
+    "path": "examples/shots/muroran-scenic.json",
+    "plan": "examples/plans/muroran-scenic.json",
+    "repo": "https://github.com/dwg7/michiyuki"
+  },
+  "terrain": {
+    "name": "Mapterhorn Japan Bridge DEM",
+    "shift_m": 2,
+    "tiles": "https://stars.optgeo.org/mapterhorn-japan-bridge/{z}/{x}/{y}",
+    "version": "unknown: the DEM tiles are not version-pinned in the compile record, so the exact tile vintage the heights were checked against cannot be recovered from the script",
+    "zoom": 16
+  },
+  "title": "Muroran: along the coast in one framing",
+  "tour": "muroran-scenic",
+  "urls": {
+    "manifest": "https://dwg7.unopengis.org/michiyuki-tours/tours/muroran-scenic/2026-12-09.1/manifest.json",
+    "shots": "https://dwg7.unopengis.org/michiyuki-tours/tours/muroran-scenic/2026-12-09.1/shots.json"
+  }
+}
