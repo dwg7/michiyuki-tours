@@ -1,0 +1,44 @@
+{
+  "check": {
+    "diagnostics": 0,
+    "not_checked": [
+      "data-edge"
+    ],
+    "turning_warnings": 0,
+    "viewport": "1280x800"
+  },
+  "compiler": {
+    "command": "node cli/michiyuki.mjs compile examples/new-chitose-to-haneda/plan.json -o examples/new-chitose-to-haneda/shots.json --pack --dem \"https://stars.optgeo.org/mapterhorn-japan-bridge/{z}/{x}/{y}\" --dem-zoom 10 --dem-shift 2",
+    "module": "camera/director-plan.ts (E044)",
+    "name": "michiyuki",
+    "version": "0.4.0"
+  },
+  "duration_s": 1005.9,
+  "file": "shots.json",
+  "generated_at": "2026-12-09T19:48:25+09:00",
+  "packed": "delta1",
+  "release": "2026-12-09.1",
+  "sha256": "92a4643a2f70a847dd832a8203858d11f91f536b6b32fe22da3d4f90bed3d666",
+  "shots": 2,
+  "size_bytes": 4496462,
+  "source": {
+    "commit": "3ddaea4b0949653c6ef842d3b0f94a5566d52634",
+    "note": "Byte-identical to examples/new-chitose-to-haneda/shots.json (compiled for PR #29, carried into the site by PR #33) and to the file served at dwg7.unopengis.org/michiyuki/tours/new-chitose-haneda.json; identity verified by sha256 on 2026-12-09. The plan's fix heights are from the Geospatial Information Authority of Japan elevation API, read 2026-12-09.",
+    "path": "site/public/tours/new-chitose-haneda.json",
+    "plan": "examples/new-chitose-to-haneda/plan.json",
+    "repo": "https://github.com/dwg7/michiyuki"
+  },
+  "terrain": {
+    "name": "Mapterhorn Japan Bridge DEM",
+    "shift_m": 2,
+    "tiles": "https://stars.optgeo.org/mapterhorn-japan-bridge/{z}/{x}/{y}",
+    "version": "unknown: the DEM tiles are not version-pinned in the compile record, so the exact tile vintage the heights were checked against cannot be recovered from the script",
+    "zoom": 10
+  },
+  "title": "New Chitose to Haneda: the real route (Y10/Y11) flown as one follow",
+  "tour": "new-chitose-haneda",
+  "urls": {
+    "manifest": "https://data.source.coop/smartmaps/foil4gr1/michiyuki/tours/new-chitose-haneda/2026-12-09.1/manifest.json",
+    "shots": "https://data.source.coop/smartmaps/foil4gr1/michiyuki/tours/new-chitose-haneda/2026-12-09.1/shots.json"
+  }
+}
