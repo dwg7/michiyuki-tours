@@ -1,0 +1,44 @@
+{
+  "check": {
+    "diagnostics": 0,
+    "not_checked": [
+      "data-edge"
+    ],
+    "turning_warnings": 0,
+    "viewport": "1280x800"
+  },
+  "compiler": {
+    "command": "node cli/michiyuki.mjs compile examples/plans/muroran-framed.json -o examples/shots/muroran-framed.json --dem \"https://stars.optgeo.org/mapterhorn-japan-bridge/{z}/{x}/{y}\" --dem-zoom 16 --dem-shift 2",
+    "module": "camera/director-plan.ts (E044)",
+    "name": "michiyuki",
+    "version": "0.4.0"
+  },
+  "duration_s": 224.5,
+  "file": "shots.json",
+  "generated_at": "2026-12-09T22:23:00+09:00",
+  "packed": "none",
+  "release": "2026-12-09.1",
+  "sha256": "2aaf0ebe64e10e9a727ced59ee6459c8bd27252f518a65105874ff25db1f7710",
+  "shots": 1,
+  "size_bytes": 88196,
+  "source": {
+    "commit": "2ffdd1e98a73f89ea15e5faccd28ee08bb60fcad",
+    "note": "Byte-identical to examples/shots/muroran-framed.json in dwg7/michiyuki at the commit above (main HEAD when this release was prepared); identity verified by sha256 on 2026-12-09. Duration measured with michiyuki's scriptDuration on the parsed script: 224.46105229415008 s (catalogued as 224.5 s). E058: as muroran-scenic, with the zoom and pitch hfu/murorantiles gives each of the nine places, as height and pitch on an 800 px canvas: one track from the steelworks along the waterfront and through the town toward Cape Chikyu, the camera stopping at each place to frame it. Recompiling the plan with the recorded command at the commit above reproduces the shots exactly; only the plan path string in the header differs (the plan has moved from demo/plans/ to examples/plans/ since the script was first compiled). The check is clean: no diagnostics and no turning warnings (data-edge not checked). The shots carry no packed declaration, so packed is none.",
+    "path": "examples/shots/muroran-framed.json",
+    "plan": "examples/plans/muroran-framed.json",
+    "repo": "https://github.com/dwg7/michiyuki"
+  },
+  "terrain": {
+    "name": "Mapterhorn Japan Bridge DEM",
+    "shift_m": 2,
+    "tiles": "https://stars.optgeo.org/mapterhorn-japan-bridge/{z}/{x}/{y}",
+    "version": "unknown: the DEM tiles are not version-pinned in the compile record, so the exact tile vintage the heights were checked against cannot be recovered from the script",
+    "zoom": 16
+  },
+  "title": "Muroran: along the coast, framed at each place",
+  "tour": "muroran-framed",
+  "urls": {
+    "manifest": "https://dwg7.unopengis.org/michiyuki-tours/tours/muroran-framed/2026-12-09.1/manifest.json",
+    "shots": "https://dwg7.unopengis.org/michiyuki-tours/tours/muroran-framed/2026-12-09.1/shots.json"
+  }
+}
