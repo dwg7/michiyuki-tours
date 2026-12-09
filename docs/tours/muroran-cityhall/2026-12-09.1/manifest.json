@@ -1,0 +1,44 @@
+{
+  "check": {
+    "diagnostics": 2,
+    "not_checked": [
+      "data-edge"
+    ],
+    "turning_warnings": 0,
+    "viewport": "1280x800"
+  },
+  "compiler": {
+    "command": "node cli/michiyuki.mjs compile examples/plans/muroran-cityhall.json -o examples/shots/muroran-cityhall.json --dem \"https://stars.optgeo.org/mapterhorn-japan-bridge/{z}/{x}/{y}\" --dem-zoom 16 --dem-shift 2",
+    "module": "camera/director-plan.ts (E044)",
+    "name": "michiyuki",
+    "version": "0.4.0"
+  },
+  "duration_s": 52.5,
+  "file": "shots.json",
+  "generated_at": "2026-12-09T21:36:00+09:00",
+  "packed": "none",
+  "release": "2026-12-09.1",
+  "sha256": "0c686f5a0202e29bc34e723efd776b76a7c3bd66eab9d7adcdbc4287759e454e",
+  "shots": 5,
+  "size_bytes": 1723,
+  "source": {
+    "commit": "2ffdd1e98a73f89ea15e5faccd28ee08bb60fcad",
+    "note": "Byte-identical to examples/shots/muroran-cityhall.json in dwg7/michiyuki at the commit above (main HEAD when this release was prepared); identity verified by sha256 on 2026-12-09. Duration measured with michiyuki's scriptDuration on the parsed script: 52.5 s. E059: the City Hall scene of hfu/murorantiles (docs/citywide.html) as eyes; the roof's height (17.882 m) and the eyes' places are murorantiles'. The script is the plan compiled with a 2 m DEM shift, matching the terrain lowering of the page that plays the tour; the same plan compiled with shift 0 is kept beside it in michiyuki as muroran-cityhall-unshifted.json (52.1 s). Recompiling the plan with the recorded command at the commit above reproduces the shots exactly; only the plan path string in the header differs (the plan has moved from demo/plans/ to examples/plans/ since the script was first compiled). The two diagnostics are clearance warnings: the street-level eyes sit 2.0 m above the ground by design. The shots carry no packed declaration, so packed is none.",
+    "path": "examples/shots/muroran-cityhall.json",
+    "plan": "examples/plans/muroran-cityhall.json",
+    "repo": "https://github.com/dwg7/michiyuki"
+  },
+  "terrain": {
+    "name": "Mapterhorn Japan Bridge DEM",
+    "shift_m": 2,
+    "tiles": "https://stars.optgeo.org/mapterhorn-japan-bridge/{z}/{x}/{y}",
+    "version": "unknown: the DEM tiles are not version-pinned in the compile record, so the exact tile vintage the heights were checked against cannot be recovered from the script",
+    "zoom": 16
+  },
+  "title": "Muroran City Hall: roof and plaza",
+  "tour": "muroran-cityhall",
+  "urls": {
+    "manifest": "https://dwg7.unopengis.org/michiyuki-tours/tours/muroran-cityhall/2026-12-09.1/manifest.json",
+    "shots": "https://dwg7.unopengis.org/michiyuki-tours/tours/muroran-cityhall/2026-12-09.1/shots.json"
+  }
+}
