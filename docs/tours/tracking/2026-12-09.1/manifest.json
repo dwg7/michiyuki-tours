@@ -1,0 +1,43 @@
+{
+  "check": {
+    "diagnostics": 0,
+    "not_checked": [
+      "data-edge"
+    ],
+    "turning_warnings": 0,
+    "viewport": "1280x800"
+  },
+  "compiler": {
+    "command": "node cli/michiyuki.mjs compile examples/plans/recipes/tracking.json -o shots.json --dem \"https://stars.optgeo.org/mapterhorn-japan-bridge/{z}/{x}/{y}\" --dem-zoom 16 --dem-shift 2",
+    "module": "camera/director-plan.ts (E044)",
+    "name": "michiyuki",
+    "version": "0.4.0"
+  },
+  "duration_s": 44.4,
+  "file": "shots.json",
+  "generated_at": "2026-12-09T22:26:19+09:00",
+  "packed": "none",
+  "release": "2026-12-09.1",
+  "sha256": "14128b2f7d9b6c864b9ad3754b36fae2e9227cb7c3781fbd5097825b22ce44c9",
+  "shots": 1,
+  "size_bytes": 17118,
+  "source": {
+    "commit": "2ffdd1e98a73f89ea15e5faccd28ee08bb60fcad",
+    "note": "Compiled for this release from the plan at the commit above; the shots are not kept in dwg7/michiyuki. The plan is one of the eleven shot recipes of documents/shot-recipes.md in dwg7/michiyuki, from yuiseki's PR #10 (merged), kept at examples/plans/recipes/tracking.json. Until this release the michiyuki demo site imported the plan and compiled it in the page, over the page's terrain; these shots are the same plan compiled ahead of time with the michiyuki CLI, the main line of dwg7/michiyuki#1, over the Mapterhorn Japan Bridge DEM at zoom 16 with the 2 m shift the playing page applies, so the heights the page used to read from its terrain are baked in. Duration measured with michiyuki's scriptDuration on the parsed script: 44.4441 s. The compile check found nothing: no diagnostics, no turning warnings. The data-edge check is not made by a CLI compile (notChecked: data-edge), as with the other releases in this repository. The shots carry no packed declaration, so packed is none. The plan's line is examples/data/chuo-line-kanda-tokyo.geojson in dwg7/michiyuki, traced from OpenStreetMap (© OpenStreetMap contributors, ODbL) — the one non-CC0 file in that repository; the demo site shows the OpenStreetMap credit while this tour is chosen.",
+    "plan": "examples/plans/recipes/tracking.json",
+    "repo": "https://github.com/dwg7/michiyuki"
+  },
+  "terrain": {
+    "name": "Mapterhorn Japan Bridge DEM",
+    "shift_m": 2,
+    "tiles": "https://stars.optgeo.org/mapterhorn-japan-bridge/{z}/{x}/{y}",
+    "version": "unknown: the DEM tiles are not version-pinned, so the exact tile vintage the heights were checked against cannot be recovered from the script",
+    "zoom": 16
+  },
+  "title": "Recipe: tracking along a railway",
+  "tour": "tracking",
+  "urls": {
+    "manifest": "https://dwg7.unopengis.org/michiyuki-tours/tours/tracking/2026-12-09.1/manifest.json",
+    "shots": "https://dwg7.unopengis.org/michiyuki-tours/tours/tracking/2026-12-09.1/shots.json"
+  }
+}
