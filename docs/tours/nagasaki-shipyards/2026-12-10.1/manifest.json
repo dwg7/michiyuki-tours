@@ -1,0 +1,44 @@
+{
+  "check": {
+    "diagnostics": 0,
+    "not_checked": [
+      "data-edge"
+    ],
+    "turning_warnings": 0,
+    "viewport": "1280x800"
+  },
+  "compiler": {
+    "command": "node cli/michiyuki.mjs compile examples/nagasaki-shipyards/plan.json -o examples/nagasaki-shipyards/shots.json --pack --dem \"https://stars.optgeo.org/mapterhorn-japan-bridge/{z}/{x}/{y}\" --dem-zoom 13 --dem-shift 2",
+    "module": "camera/director-plan.ts (E044)",
+    "name": "michiyuki",
+    "version": "0.4.0"
+  },
+  "duration_s": 1187.4,
+  "file": "shots.json",
+  "generated_at": "2026-12-10T10:12:02+09:00",
+  "packed": "delta1",
+  "release": "2026-12-10.1",
+  "sha256": "0389951d6fe50d918adc6c9bf4dfea4bd351af7d45cc37856e09c242b27b967d",
+  "shots": 32,
+  "size_bytes": 552936,
+  "source": {
+    "commit": "6ef92ef73c4f193bf83bc91975f61a51875e94b9",
+    "note": "Byte-identical to examples/nagasaki-shipyards/shots.json in dwg7/michiyuki at the commit above (merged to main by PR #30 on 2026-12-09); identity verified by sha256 on 2026-12-10. Fifteen shipyards up the coast of Nagasaki prefecture, from Fukahori to Tabira in Hirado, about 100 km of coast; the yards' coordinates, look-at points, crane heights and extents were measured against the dorayaki-nagasaki tileset on 2026-12-09. check() reports no errors and no warnings: the worst sampled bearing rate is 15.0 degrees per second, at the turning threshold but not over it, and the lowest camera clearance is 24.5 m.",
+    "path": "examples/nagasaki-shipyards/shots.json",
+    "plan": "examples/nagasaki-shipyards/plan.json",
+    "repo": "https://github.com/dwg7/michiyuki"
+  },
+  "terrain": {
+    "name": "Mapterhorn Japan Bridge DEM",
+    "shift_m": 2,
+    "tiles": "https://stars.optgeo.org/mapterhorn-japan-bridge/{z}/{x}/{y}",
+    "version": "unknown: the DEM tiles are not version-pinned in the compile record, so the exact tile vintage the heights were checked against cannot be recovered from the script",
+    "zoom": 13
+  },
+  "title": "Nagasaki shipyards: Fukahori to Hirado",
+  "tour": "nagasaki-shipyards",
+  "urls": {
+    "manifest": "https://dwg7.unopengis.org/michiyuki-tours/tours/nagasaki-shipyards/2026-12-10.1/manifest.json",
+    "shots": "https://dwg7.unopengis.org/michiyuki-tours/tours/nagasaki-shipyards/2026-12-10.1/shots.json"
+  }
+}
