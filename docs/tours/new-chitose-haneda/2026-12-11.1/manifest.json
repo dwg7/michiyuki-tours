@@ -1,0 +1,44 @@
+{
+  "check": {
+    "diagnostics": 0,
+    "not_checked": [
+      "data-edge"
+    ],
+    "turning_warnings": 0,
+    "viewport": "1280x800"
+  },
+  "compiler": {
+    "command": "node cli/michiyuki.mjs compile examples/new-chitose-to-haneda/plan.json -o examples/new-chitose-to-haneda/shots.json --pack --dem \"https://stars.optgeo.org/mapterhorn-japan-bridge/{z}/{x}/{y}\" --dem-zoom 10 --dem-shift 2",
+    "module": "camera/director-plan.ts (E044)",
+    "name": "michiyuki",
+    "version": "0.6.0"
+  },
+  "duration_s": 1069.3,
+  "file": "shots.json",
+  "generated_at": "2026-12-11T17:05:09+09:00",
+  "packed": "delta1",
+  "release": "2026-12-11.1",
+  "sha256": "84d692b93a8c0f311304e6239da1bcd3699209569d114e9fe62357d5b05d9c62",
+  "shots": 2,
+  "size_bytes": 4675739,
+  "source": {
+    "commit": "23c4c36402b50992fe52fffe011f2a6016c5c26d",
+    "note": "Byte-identical to examples/new-chitose-to-haneda/shots.json in dwg7/michiyuki at the commit above (main, after PR #50 merged 2026-12-11); identity verified by sha256 on 2026-12-11. Recompiled with michiyuki 0.6.0 after the compiler's follow arc-length fix (PR #50): framing keys and sampling now share one geodesic arc length, and the plan-side correction that absorbed the old disagreement (about 6.7 km over the route) is removed. The tour still begins with a take-off roll on New Chitose runway 01L (rotation at 1,300 m, liftoff at about 1,550 m) and ends on Haneda runway 34R: a glide of about 3.1 degrees, touchdown about 400 m past the landing threshold (displaced 360 m), and a roll-out to a stop 1,384 m past it. Duration 1,069.3 s (2026-12-10.1: 1,063.6 s). Runway choice and geometry are unchanged from 2026-12-10.1: FlightAware track records (ADS-B derived) for JAL504 and ANA54 over 2026-12-05 to 2026-12-10 (01L eleven times, 01R once; 34R on nine of ten north-wind arrivals) and AIP Japan AD 2.12, cross-checked against OurAirports and OpenStreetMap. check() reports no errors and no turning warnings; its three clearance warnings are the runway surface itself (the eye at 11.0 m, the take-off roll at 7.2 m, the landing roll-out at 5.1 m), ground contact by design. The plan's fix heights are from the Geospatial Information Authority of Japan elevation API, read 2026-12-09.",
+    "path": "examples/new-chitose-to-haneda/shots.json",
+    "plan": "examples/new-chitose-to-haneda/plan.json",
+    "repo": "https://github.com/dwg7/michiyuki"
+  },
+  "terrain": {
+    "name": "Mapterhorn Japan Bridge DEM",
+    "shift_m": 2,
+    "tiles": "https://stars.optgeo.org/mapterhorn-japan-bridge/{z}/{x}/{y}",
+    "version": "unknown: the DEM tiles are not version-pinned in the compile record, so the exact tile vintage the heights were checked against cannot be recovered from the script",
+    "zoom": 10
+  },
+  "title": "New Chitose to Haneda: runway 01L to runway 34R, the real route (Y10/Y11) flown as one follow",
+  "tour": "new-chitose-haneda",
+  "urls": {
+    "manifest": "https://dwg7.unopengis.org/michiyuki-tours/tours/new-chitose-haneda/2026-12-11.1/manifest.json",
+    "shots": "https://dwg7.unopengis.org/michiyuki-tours/tours/new-chitose-haneda/2026-12-11.1/shots.json"
+  }
+}
