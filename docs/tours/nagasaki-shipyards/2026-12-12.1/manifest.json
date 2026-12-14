@@ -1,0 +1,44 @@
+{
+  "check": {
+    "diagnostics": 0,
+    "not_checked": [
+      "data-edge"
+    ],
+    "turning_warnings": 0,
+    "viewport": "1280x800"
+  },
+  "compiler": {
+    "command": "node cli/michiyuki.mjs compile examples/nagasaki-shipyards/plan.json -o examples/nagasaki-shipyards/shots.json --pack --dem \"https://stars.optgeo.org/mapterhorn-japan-bridge/{z}/{x}/{y}\" --dem-zoom 13 --dem-shift 2",
+    "module": "camera/director-plan.ts (E044)",
+    "name": "michiyuki",
+    "version": "0.6.0"
+  },
+  "duration_s": 976.7,
+  "file": "shots.json",
+  "generated_at": "2026-12-12T11:50:00+09:00",
+  "packed": "delta1",
+  "release": "2026-12-12.1",
+  "sha256": "d717b53d06dfd08d91d7a4ecd92b342bbe2694e8c71c5f2fd131e38dbf29f984",
+  "shots": 27,
+  "size_bytes": 399899,
+  "source": {
+    "repo": "https://github.com/dwg7/michiyuki",
+    "path": "examples/nagasaki-shipyards/shots.json",
+    "plan": "examples/nagasaki-shipyards/plan.json",
+    "commit": "d02b6e37ec0a1ac57023bb7145cc31fcf9382576",
+    "note": "Revision of 2026-12-10.1: shots 10 to 12 (Mitsubishi) re-aimed at the Tategami plant (129.85339E 32.73168N), shots 22 to 25 (SSK) re-aimed at the Tategami dock in Sasebo (129.7030E 33.1634N), both orbits at about 0.7 of their former radius; the Nakazato (26 and 27) and Hirado (28 to 31) shots are removed and the tour ends on the rise over the Sasebo dock row and a 5 s hold (compiled with michiyuki 0.6.0). The other shots are unchanged."
+  },
+  "terrain": {
+    "name": "Mapterhorn Japan Bridge DEM",
+    "shift_m": 2,
+    "tiles": "https://stars.optgeo.org/mapterhorn-japan-bridge/{z}/{x}/{y}",
+    "version": "unknown: the DEM tiles are not version-pinned in the compile record, so the exact tile vintage the heights were checked against cannot be recovered from the script",
+    "zoom": 13
+  },
+  "title": "Nagasaki shipyards: Fukahori to Sasebo",
+  "tour": "nagasaki-shipyards",
+  "urls": {
+    "manifest": "https://dwg7.unopengis.org/michiyuki-tours/tours/nagasaki-shipyards/2026-12-12.1/manifest.json",
+    "shots": "https://dwg7.unopengis.org/michiyuki-tours/tours/nagasaki-shipyards/2026-12-12.1/shots.json"
+  }
+}
