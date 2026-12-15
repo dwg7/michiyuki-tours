@@ -1,0 +1,45 @@
+{
+  "check": {
+    "diagnostics": 2,
+    "not_checked": [
+      "data-edge",
+      "elevation: 19 tile(s) far from the route, read as unknown"
+    ],
+    "turning_warnings": 0,
+    "viewport": "1280x800"
+  },
+  "compiler": {
+    "command": "node cli/michiyuki.mjs compile examples/nyc-1st-avenue/plan.json -o examples/nyc-1st-avenue/shots.json --dem \"<dtm dir>/{z}/{x}/{y}.png\" --dem-zoom 14 --dem-shift 2",
+    "module": "camera/director-plan.ts (E044)",
+    "name": "michiyuki",
+    "version": "0.6.0"
+  },
+  "duration_s": 220.9,
+  "file": "shots.json",
+  "generated_at": "2026-12-15T21:36:00+09:00",
+  "packed": "none",
+  "release": "2026-12-15.1",
+  "sha256": "7dd12377ea465df4f6b0a0d952b72633cd3a74840f243bf57fcc1b6cd879377a",
+  "shots": 3,
+  "size_bytes": 19102,
+  "source": {
+    "commit": "7e8daed675e8940ed71f59e34947ad6977ed41e7",
+    "note": "Byte-identical to examples/nyc-1st-avenue/shots.json in dwg7/michiyuki at the commit above (merged to main by PR #57); identity verified by sha256 on 2026-12-15. The road is OpenStreetMap's surface 1st Avenue (the tunnel under the United Nations is not driven); its heights are the dorayaki-nyc-midtown terrain's. Two clearance warnings are informational (the camera 4.6 to 4.9 m over the terrain by design; a script with an eye shot makes the demo skip its 15 m clearance). Dorayaki's tour linter on this script: 0 errors, no ground unknown, no frame looking at land without data, no cuts. Plays on the dorayaki-nyc-midtown tileset.",
+    "path": "examples/nyc-1st-avenue/shots.json",
+    "plan": "examples/nyc-1st-avenue/plan.json",
+    "repo": "https://github.com/dwg7/michiyuki"
+  },
+  "terrain": {
+    "name": "dorayaki-nyc-midtown terrain (the lidar's ground class, 1 m, as Terrarium tiles)",
+    "shift_m": 2,
+    "tiles": "https://data.source.coop/smartmaps/foil4gr1/dorayaki/dorayaki-nyc-midtown-dtm.pmtiles",
+    "version": "unknown: the compile read PNG tiles extracted from the archive; the archive's ETag was not recorded",
+    "zoom": 14
+  },
+  "title": "1st Avenue, New York: a drive north at a driver's height",
+  "tour": "nyc-1st-avenue",
+  "urls": {
+    "manifest": "https://dwg7.unopengis.org/michiyuki-tours/tours/nyc-1st-avenue/2026-12-15.1/manifest.json",
+    "shots": "https://dwg7.unopengis.org/michiyuki-tours/tours/nyc-1st-avenue/2026-12-15.1/shots.json"
+  }
+}
