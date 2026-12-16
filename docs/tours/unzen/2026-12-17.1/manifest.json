@@ -20,8 +20,8 @@
   "shots": 4,
   "size_bytes": 107995,
   "source": {
-    "commit": "13c06c5704695f24c995f6d89532243ef9cd1492",
-    "note": "Byte-identical to examples/unzen/shots.json in dwg7/michiyuki at the commit above; identity verified by sha256 on 2026-12-17. Its camera is that of demo/shots/unzen.json in dwg7/dorayaki (6d8fb63); only the script's note, the plan's path in it and the intent's wording differ. Compiled by Dorayaki on its terrain; michiyuki 0.6.0 reads and checks it without diagnostics (no ground, so clearance and data edge not checked there). Dorayaki's tour linter: 0 errors, 0 warnings, lowest clearance 354 m, no cuts. About 930 MB of tiles. Plays on the dorayaki-nagasaki tileset.",
+    "commit": "eb9f7c0dc581b44cfe3eca55dec4376bcdc945f8",
+    "note": "Byte-identical to examples/unzen/shots.json in dwg7/michiyuki at the commit above (merged to main by PR #58); identity verified by sha256 on 2026-12-17. Its camera is that of demo/shots/unzen.json in dwg7/dorayaki (6d8fb63); only the script's note, the plan's path in it and the intent's wording differ. Compiled by Dorayaki on its terrain; michiyuki 0.6.0 reads and checks it without diagnostics (no ground, so clearance and data edge not checked there). Dorayaki's tour linter: 0 errors, 0 warnings, lowest clearance 354 m, no cuts. About 930 MB of tiles. Plays on the dorayaki-nagasaki tileset.",
     "path": "examples/unzen/shots.json",
     "plan": "examples/unzen/plan.json",
     "repo": "https://github.com/dwg7/michiyuki"
