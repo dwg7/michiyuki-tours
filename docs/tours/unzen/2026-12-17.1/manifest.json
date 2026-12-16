@@ -1,0 +1,42 @@
+{
+  "check": {
+    "diagnostics": 0,
+    "not_checked": [],
+    "turning_warnings": 0,
+    "viewport": "1280x800"
+  },
+  "compiler": {
+    "command": "npm run plan:compile -- demo/plans/unzen.json demo/shots/unzen.json --size 1280x800 (in dwg7/dorayaki)",
+    "module": "camera/director-plan.ts (E044)",
+    "name": "michiyuki",
+    "version": "0.5.0"
+  },
+  "duration_s": 368.3,
+  "file": "shots.json",
+  "generated_at": "2026-12-17T07:00:00+09:00",
+  "packed": "none",
+  "release": "2026-12-17.1",
+  "sha256": "a24f721764e2b9bf9bed35de4f69b4f43d5814623934575037094ab93c6e6d01",
+  "shots": 4,
+  "size_bytes": 107995,
+  "source": {
+    "commit": "13c06c5704695f24c995f6d89532243ef9cd1492",
+    "note": "Byte-identical to examples/unzen/shots.json in dwg7/michiyuki at the commit above; identity verified by sha256 on 2026-12-17. Its camera is that of demo/shots/unzen.json in dwg7/dorayaki (6d8fb63); only the script's note, the plan's path in it and the intent's wording differ. Compiled by Dorayaki on its terrain; michiyuki 0.6.0 reads and checks it without diagnostics (no ground, so clearance and data edge not checked there). Dorayaki's tour linter: 0 errors, 0 warnings, lowest clearance 354 m, no cuts. About 930 MB of tiles. Plays on the dorayaki-nagasaki tileset.",
+    "path": "examples/unzen/shots.json",
+    "plan": "examples/unzen/plan.json",
+    "repo": "https://github.com/dwg7/michiyuki"
+  },
+  "terrain": {
+    "name": "mapterhorn-japan-bridge (stars.optgeo.org)",
+    "shift_m": 2,
+    "tiles": "https://stars.optgeo.org/mapterhorn-japan-bridge",
+    "version": "unknown: the server's version was not recorded",
+    "zoom": 16
+  },
+  "title": "Unzen: from the Ariake Sea up to Heisei-shinzan",
+  "tour": "unzen",
+  "urls": {
+    "manifest": "https://dwg7.unopengis.org/michiyuki-tours/tours/unzen/2026-12-17.1/manifest.json",
+    "shots": "https://dwg7.unopengis.org/michiyuki-tours/tours/unzen/2026-12-17.1/shots.json"
+  }
+}
