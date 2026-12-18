@@ -1,0 +1,42 @@
+{
+  "check": {
+    "diagnostics": 0,
+    "not_checked": [
+      "clearance",
+      "data-edge"
+    ],
+    "viewport": "1280x800"
+  },
+  "compiler": {
+    "command": "npm run plan:compile -- demo/plans/nagasaki-all.json demo/shots/nagasaki-all.json --size 1280x800 --map-zoom 13 (in dwg7/dorayaki; terrain-aware; then packed delta1)",
+    "module": "director-plan.ts (E044)",
+    "name": "michiyuki",
+    "version": "0.6.0"
+  },
+  "duration_s": 1087.0,
+  "file": "shots.json",
+  "generated_at": "2026-12-19T22:00:00+09:00",
+  "packed": "delta1",
+  "release": "2026-12-19.1",
+  "sha256": "0e99c9c091ce339ea244969411448b6349731a30f13216901a7e0b8dc72022b3",
+  "shots": 23,
+  "size_bytes": 12668,
+  "source": {
+    "note": "Byte-identical to demo/shots/nagasaki-all.json in dwg7/dorayaki (identity by sha256). The stops version of the whole-prefecture tour: eleven places (Tsushima Hitakatsu, Aso Bay, Izuhara, Iki, Hirado, Sasebo and Kujukushima, Nagasaki, Unzen, Fukue, Nakadori, Uku), each looked round for 22 to 38 s, with fast high flights between them, and a caption on each beat (the place's name, or where the flight goes). Captions need michiyuki 0.6.0 and a host that shows them (Dorayaki's viewer does). Compiled on the terrain (map zoom 13). The tour linter's loading check: with ahead-3s fetching 149 late tiles at 8 MB/s and 658 at 2.4 MB/s, so it needs the tiles ahead of it (full-EDF: 1 late tile at both speeds); about 740 MB of tiles wanted. Its clearance and data-edge parts were not finished (the run was stopped after 50 minutes); the plan holds the camera at least 4 km above the ground. Seen in the viewer at eleven stops and flights, not played through.",
+    "path": "demo/shots/nagasaki-all.json",
+    "plan": "demo/plans/nagasaki-all.json",
+    "repo": "https://github.com/dwg7/dorayaki"
+  },
+  "terrain": {
+    "name": "mapterhorn-japan-bridge (stars.optgeo.org)",
+    "note": "Not used by the compiler (the script has no ground); used only by lint:tour afterwards (Dorayaki D32 terrain, zoom 16, lowered 2 m).",
+    "tiles": "https://stars.optgeo.org/mapterhorn-japan-bridge",
+    "version": "unknown: the server's version was not recorded"
+  },
+  "title": "All of Nagasaki: eleven places, from far above",
+  "tour": "nagasaki-all",
+  "urls": {
+    "manifest": "https://dwg7.unopengis.org/michiyuki-tours/tours/nagasaki-all/2026-12-19.1/manifest.json",
+    "shots": "https://dwg7.unopengis.org/michiyuki-tours/tours/nagasaki-all/2026-12-19.1/shots.json"
+  }
+}
