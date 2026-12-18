@@ -1,0 +1,43 @@
+{
+  "check": {
+    "diagnostics": 0,
+    "not_checked": [
+      "clearance",
+      "data-edge"
+    ],
+    "turning_warnings": 2,
+    "viewport": "1280x800"
+  },
+  "compiler": {
+    "command": "node cli/michiyuki.mjs compile demo/plans/nagasaki-all.json -o demo/shots/nagasaki-all.json (michiyuki, without terrain; in dwg7/dorayaki the plan, in dwg7/michiyuki the compiler)",
+    "module": "director-plan.ts (E044)",
+    "name": "michiyuki",
+    "version": "0.5.0"
+  },
+  "duration_s": 2220.9,
+  "file": "shots.json",
+  "generated_at": "2026-12-18T19:30:00+09:00",
+  "packed": "delta1",
+  "release": "2026-12-18.1",
+  "sha256": "46a5280e66377c3d535e660da29e79a992a264c616fc119185ca4a59ae83aa44",
+  "shots": 8,
+  "size_bytes": 1718514,
+  "source": {
+    "note": "Byte-identical to demo/shots/nagasaki-all.json (packed, delta1: it unpacks to the same camera as the plain compile, checked) in dwg7/dorayaki (the pull request that adds this release; identity by sha256). Compiled without terrain: the camera flies at a constant 6 km above sea level, so the clearance and the data edge were checked afterwards by Dorayaki's tour linter on the terrain (D32): 0 errors, 0 warnings, lowest clearance 4.6 km; the gaze is on the sea for about 47% of the time (the islands are small). The compiler reports bearing changes of 15.1 degrees per second in two of the eight shots (the limit is 15). About 990 MB of tiles wanted in all; ahead-3s fetching shows no late tile at 8 MB/s, and at 2.4 MB/s the tour needs the tiles ahead of it (a wait before playing). Plays on the dorayaki-nagasaki tileset of 2026-12-17 (the full prefecture, ?v=20261217a), not on the earlier one; it was seen in the viewer on Tsushima, Goto, Uku and Ojika only, and not played through.",
+    "path": "demo/shots/nagasaki-all.json",
+    "plan": "demo/plans/nagasaki-all.json",
+    "repo": "https://github.com/dwg7/dorayaki"
+  },
+  "terrain": {
+    "name": "mapterhorn-japan-bridge (stars.optgeo.org)",
+    "note": "Not used by the compiler (the script has no ground); used only by lint:tour afterwards (Dorayaki D32 terrain, zoom 16, lowered 2 m).",
+    "tiles": "https://stars.optgeo.org/mapterhorn-japan-bridge",
+    "version": "unknown: the server's version was not recorded"
+  },
+  "title": "All of Nagasaki: Tsushima to Goto, from far above",
+  "tour": "nagasaki-all",
+  "urls": {
+    "manifest": "https://dwg7.unopengis.org/michiyuki-tours/tours/nagasaki-all/2026-12-18.1/manifest.json",
+    "shots": "https://dwg7.unopengis.org/michiyuki-tours/tours/nagasaki-all/2026-12-18.1/shots.json"
+  }
+}
